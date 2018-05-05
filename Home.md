@@ -12,4 +12,4 @@ The solution can be cloned, modified and deployed under the GNU license, but the
 
 The initial release ("Agricola"), will provide the ability to store templates and generate tag snippets based on simple form parameters.  The initial development environment will use VueJS, AWS Lambda-NodeJS, and AWS DynamoDB.
 
-
+The initial API specification is viewable here: [TagGen API](https://app.swaggerhub.com/apis/danjaye/TagGen/0.1.0)
